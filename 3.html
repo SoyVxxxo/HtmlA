@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atributos de HTML - Multimedia y Enlaces</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header id="top">
+    <h1>Guía de Atributos HTML</h1>
+    <nav class="toc">
+      <ul>
+        <li><a href="index.html">1</a></li>       
+        <li><a href="2.html">2</a></li>
+        <li><a href="3.html" class="active">3</a></li>
+        <li><a href="4.html">4</a></li>
+        <li><a href="5.html">5</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contenido principal -->
+  <div class="container">
+    <h2>3. Multimedia</h2>
+    <p>
+      Los atributos multimedia permiten controlar imágenes, audio y video en HTML, 
+      ofreciendo opciones de accesibilidad, reproducción y adaptación responsive.
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Atributo</th>
+          <th>Función</th>
+          <th>Ejemplo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>src</td><td>Fuente del recurso</td><td><code>&lt;img src="foto.jpg"&gt;</code></td></tr>
+        <tr><td>alt</td><td>Texto alternativo</td><td><code>&lt;img src="foto.jpg" alt="Descripción"&gt;</code></td></tr>
+        <tr><td>width / height</td><td>Dimensiones</td><td><code>&lt;img width="200" height="100"&gt;</code></td></tr>
+        <tr><td>controls</td><td>Controles de reproducción</td><td><code>&lt;video controls&gt;</code></td></tr>
+        <tr><td>autoplay</td><td>Reproduce automáticamente</td><td><code>&lt;audio autoplay&gt;</code></td></tr>
+        <tr><td>loop</td><td>Repite indefinidamente</td><td><code>&lt;video loop&gt;</code></td></tr>
+        <tr><td>muted</td><td>Inicia silenciado</td><td><code>&lt;video muted&gt;</code></td></tr>
+        <tr><td>poster</td><td>Imagen previa</td><td><code>&lt;video poster="preview.jpg"&gt;</code></td></tr>
+        <tr><td>preload</td><td>Precarga</td><td><code>&lt;audio preload="metadata"&gt;</code></td></tr>
+        <tr><td>srcset / sizes</td><td>Imágenes responsive</td><td><code>&lt;img src="img.jpg" srcset="img2.jpg 2x" sizes="50vw"&gt;</code></td></tr>
+        <tr><td>crossorigin</td><td>Control CORS</td><td><code>&lt;img crossorigin="anonymous"&gt;</code></td></tr>
+        <tr><td>usemap</td><td>Mapa de imagen</td><td><code>&lt;img src="mapa.png" usemap="#mapa"&gt;</code></td></tr>
+      </tbody>
+    </table>
+
+    <h2>4. Enlaces y Navegación</h2>
+    <p>
+      Los atributos de enlaces permiten definir destinos, comportamientos y relaciones entre documentos, 
+      siendo esenciales para la navegación web.
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Atributo</th>
+          <th>Función</th>
+          <th>Ejemplo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>href</td><td>URL destino</td><td><code>&lt;a href="pagina.html"&gt;Ir&lt;/a&gt;</code></td></tr>
+        <tr><td>target</td><td>Dónde abrir</td><td><code>&lt;a target="_blank"&gt;</code></td></tr>
+        <tr><td>download</td><td>Fuerza descarga</td><td><code>&lt;a href="archivo.pdf" download&gt;</code></td></tr>
+        <tr><td>rel</td><td>Relación con destino</td><td><code>&lt;a rel="nofollow"&gt;</code></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <nav>
+     |<a href="2.html">Anterior</a> |
+      <a href="3.html">Inicio</a> |
+      <a href="4.html">Siguiente</a> |
+    </nav>
+    <p>&copy; 2025 Manual HTML - Proyecto Educativo</p>
+  </footer>
+</body>
+</html>

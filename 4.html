@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atributos de HTML - Tablas y Metadatos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header id="top">
+    <h1>Guía de Atributos HTML</h1>
+    <nav class="toc">
+      <ul>
+        <li><a href="index.html">1</a></li>       
+        <li><a href="2.html">2</a></li>
+        <li><a href="3.html">3</a></li>
+        <li><a href="4.html" class="active">4</a></li>
+        <li><a href="5.html">5</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contenido principal -->
+  <div class="container">
+    <h2>5. Tablas y Listas</h2>
+    <p>
+      Los atributos de tablas y listas permiten estructurar mejor la información, 
+      definiendo relaciones entre celdas y personalizando la numeración de listas.
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Atributo</th>
+          <th>Función</th>
+          <th>Ejemplo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>colspan</td><td>Celda ocupa varias columnas</td><td><code>&lt;td colspan="2"&gt;</code></td></tr>
+        <tr><td>rowspan</td><td>Celda ocupa varias filas</td><td><code>&lt;td rowspan="3"&gt;</code></td></tr>
+        <tr><td>headers</td><td>Asocia celda con encabezado</td><td><code>&lt;td headers="id"&gt;</code></td></tr>
+        <tr><td>scope</td><td>Alcance del encabezado</td><td><code>&lt;th scope="col"&gt;</code></td></tr>
+        <tr><td>abbr</td><td>Texto corto para encabezado</td><td><code>&lt;th abbr="Nom"&gt;Nombre&lt;/th&gt;</code></td></tr>
+        <tr><td>start (&lt;ol&gt;)</td><td>Número inicial</td><td><code>&lt;ol start="5"&gt;</code></td></tr>
+        <tr><td>reversed (&lt;ol&gt;)</td><td>Lista invertida</td><td><code>&lt;ol reversed&gt;</code></td></tr>
+      </tbody>
+    </table>
+
+    <h2>6. Metadatos y Documentos</h2>
+    <p>
+      Los atributos de metadatos permiten definir información clave sobre el documento HTML, 
+      como su codificación, descripción y comportamiento frente a los navegadores.
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Atributo</th>
+          <th>Función</th>
+          <th>Ejemplo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>charset</td><td>Codificación</td><td><code>&lt;meta charset="UTF-8"&gt;</code></td></tr>
+        <tr><td>http-equiv</td><td>Equivale a cabecera HTTP</td><td><code>&lt;meta http-equiv="refresh" content="5"&gt;</code></td></tr>
+        <tr><td>name</td><td>Nombre del metadato</td><td><code>&lt;meta name="description" content="Guía HTML"&gt;</code></td></tr>
+        <tr><td>content</td><td>Valor del metadato</td><td><code>&lt;meta content="Alejandro"&gt;</code></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <nav>
+      | <a href="3.html">Anterior</a> |
+      <a href="4.html">Inicio</a> |
+      <a href="5.html">Siguiente</a> |
+    </nav>
+    <p>&copy; 2025 Manual HTML - Proyecto Educativo</p>
+  </footer>
+</body>
+</html>

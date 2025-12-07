@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atributos de HTML - Accesibilidad y Conclusión</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header id="top">
+    <h1>Guía de Atributos HTML</h1>
+    <nav class="toc">
+      <ul>
+        <li><a href="index.html">1</a></li>       
+        <li><a href="2.html">2</a></li>
+        <li><a href="3.html">3</a></li>
+        <li><a href="4.html">4</a></li>
+        <li><a href="5.html" class="active">5</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contenido principal -->
+  <div class="container">
+    <h2>7. Accesibilidad (ARIA)</h2>
+    <p>
+      Los atributos ARIA mejoran la accesibilidad de las páginas web, 
+      proporcionando información adicional para lectores de pantalla y tecnologías asistivas.
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Atributo</th>
+          <th>Función</th>
+          <th>Ejemplo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>role</td><td>Rol semántico</td><td><code>&lt;nav role="navigation"&gt;</code></td></tr>
+        <tr><td>aria-label</td><td>Texto alternativo</td><td><code>&lt;button aria-label="Cerrar"&gt;X&lt;/button&gt;</code></td></tr>
+        <tr><td>aria-hidden</td><td>Oculta de lectores</td><td><code>&lt;div aria-hidden="true"&gt;</code></td></tr>
+        <tr><td>aria-expanded</td><td>Estado expandido</td><td><code>&lt;button aria-expanded="false"&gt;Menú&lt;/button&gt;</code></td></tr>
+        <tr><td>aria-controls</td><td>Controla otro elemento</td><td><code>&lt;button aria-controls="menu"&gt;Abrir&lt;/button&gt;</code></td></tr>
+      </tbody>
+    </table>
+
+    <h2>8. Eventos (atributos especiales)</h2>
+    <p>
+      Estos atributos permiten ejecutar código JavaScript directamente desde HTML, 
+      facilitando la interacción sin necesidad de modificar el DOM con scripts externos.
+    </p>
+    <ul>
+      <li><code>onclick</code>, <code>ondblclick</code>, <code>onmouseover</code>, <code>onmouseout</code></li>
+      <li><code>onkeydown</code>, <code>onkeyup</code>, <code>onchange</code>, <code>onsubmit</code></li>
+    </ul>
+    <pre><code>&lt;button onclick="alert('Hola Alejandro!')"&gt;Haz clic&lt;/button&gt;</code></pre>
+
+    <h2>9. Atributos Obsoletos (Deprecated)</h2>
+    <p>
+      Estos atributos ya no se recomiendan en HTML5, pero aún pueden encontrarse en documentos antiguos. 
+      Hoy en día se reemplazan por CSS u otras técnicas modernas.
+    </p>
+    <ul>
+      <li><code>align</code>, <code>bgcolor</code>, <code>border</code></li>
+      <li><code>hspace</code>, <code>vspace</code>, <code>frameborder</code></li>
+      <li><code>marginwidth</code>, <code>marginheight</code></li>
+    </ul>
+
+    <h2>✅ Conclusión</h2>
+    <p>
+      Esta guía reúne todos los atributos relevantes de HTML5, organizados por categorías, con ejemplos prácticos:
+    </p>
+    <ul>
+      <li><strong>Globales</strong> → aplicables a cualquier elemento.</li>
+      <li><strong>Formularios</strong> → básicos y avanzados.</li>
+      <li><strong>Multimedia</strong> → imágenes, audio, video.</li>
+      <li><strong>Enlaces y tablas</strong> → navegación y estructura.</li>
+      <li><strong>Metadatos y accesibilidad</strong> → SEO y usabilidad.</li>
+      <li><strong>Eventos y obsoletos</strong> → interacción y legado.</li>
+    </ul>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <nav>
+    | <a href="4.html">Anterior</a> |
+      <a href="5.html">Inicio</a> |
+    </nav>
+    <p>&copy; 2025 Manual HTML - Proyecto Educativo</p>
+  </footer>
+</body>
+</html>

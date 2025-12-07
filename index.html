@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atributos de HTML - Globales</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header id="top">
+    <h1>Guía de Atributos HTML</h1>
+    <nav class="toc">
+      <ul>
+        <li><a href="index.html" class="active">1</a></li>       
+        <li><a href="2.html">2</a></li>
+        <li><a href="3.html">3</a></li>
+        <li><a href="4.html">4</a></li>
+        <li><a href="5.html">5</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contenido principal -->
+  <div class="container">
+    <h2>1. Atributos Globales</h2>
+    <p>
+      Los atributos globales son aquellos que pueden aplicarse a casi cualquier elemento HTML. 
+      Permiten personalizar la identificación, estilo, accesibilidad y comportamiento de los elementos.
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Atributo</th>
+          <th>Función</th>
+          <th>Ejemplo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>id</td><td>Identificador único</td><td><code>&lt;p id="intro"&gt;Texto&lt;/p&gt;</code></td></tr>
+        <tr><td>class</td><td>Agrupa elementos bajo una clase</td><td><code>&lt;div class="caja"&gt;&lt;/div&gt;</code></td></tr>
+        <tr><td>style</td><td>Estilos CSS en línea</td><td><code>&lt;h1 style="color:red;"&gt;Título&lt;/h1&gt;</code></td></tr>
+        <tr><td>title</td><td>Texto de ayuda al pasar el cursor</td><td><code>&lt;abbr title="HTML"&gt;HTML&lt;/abbr&gt;</code></td></tr>
+        <tr><td>lang</td><td>Idioma del contenido</td><td><code>&lt;p lang="es"&gt;Hola&lt;/p&gt;</code></td></tr>
+        <tr><td>tabindex</td><td>Orden de tabulación</td><td><code>&lt;input tabindex="1"&gt;</code></td></tr>
+        <tr><td>hidden</td><td>Oculta el elemento</td><td><code>&lt;div hidden&gt;...&lt;/div&gt;</code></td></tr>
+        <tr><td>draggable</td><td>Permite arrastrar</td><td><code>&lt;img draggable="true"&gt;</code></td></tr>
+        <tr><td>contenteditable</td><td>Hace editable el contenido</td><td><code>&lt;div contenteditable="true"&gt;Texto&lt;/div&gt;</code></td></tr>
+        <tr><td>spellcheck</td><td>Activa corrección ortográfica</td><td><code>&lt;textarea spellcheck="false"&gt;&lt;/textarea&gt;</code></td></tr>
+        <tr><td>translate</td><td>Indica si debe traducirse</td><td><code>&lt;p translate="no"&gt;BrandName&lt;/p&gt;</code></td></tr>
+        <tr><td>accesskey</td><td>Define tecla rápida</td><td><code>&lt;button accesskey="s"&gt;Guardar&lt;/button&gt;</code></td></tr>
+        <tr><td>autocapitalize</td><td>Controla capitalización automática</td><td><code>&lt;input autocapitalize="words"&gt;</code></td></tr>
+      </tbody>
+    </table>
+
+    <p>
+      Estos atributos son la base para dar identidad, accesibilidad y control a los elementos HTML. 
+      Su uso correcto mejora la interacción del usuario y la organización del documento.
+    </p>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <nav>
+      | <a href="index.html">Inicio</a> |
+      <a href="2.html">Siguiente</a> |
+    </nav>
+    <p>&copy; 2025 Manual HTML - Proyecto Educativo</p>
+  </footer>
+</body>
+</html>
